@@ -23,6 +23,7 @@ GM here we go..... slowly XD
 - standalone electron window
 - persistent login sessions
 - built-in ad and tracking blocker
+- fullscreen support w/ F11 
 
 ### setup (for nerds)
 
