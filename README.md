@@ -54,7 +54,7 @@ npm install
 
 ```
 cd dist/
-*run whatever the thing is called; something something 1.0.0.AppImage
+./chesscom-1.0.0.AppImage
 ```
 
 ### resources / credits
