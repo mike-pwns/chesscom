@@ -1,0 +1,5 @@
+# all the modules n crap
+node_modules/
+
+# builds
+dist/
