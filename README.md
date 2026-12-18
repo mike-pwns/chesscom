@@ -30,8 +30,8 @@ GM here we go..... slowly XD
 **option 1: AppImage**
 
 1. download the AppImage from releases.
-2. make it executable w/ `chmod +x chesscom.AppImage`
-3. and... run it! (do that with `./chesscom.AppImage`)
+2. make it executable w/ `chmod +x chesscom-1.0.0.AppImage`
+3. and... run it! (do that with `./chesscom-1.0.0.AppImage`)
 4. log into your account through the window and you'll be fine. persistence is in user data dir (in user config dir on linux).
 
 **option 2: build urself**
