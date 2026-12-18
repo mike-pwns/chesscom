@@ -17,6 +17,14 @@ async function createWindow() {
         }
     });
 
+
+	win.webContents.on('before-input-event', (event, input) => {
+	    if (input.key === 'F11' && input.type === 'keyDown') {
+	        event.preventDefault();
+	        win.setFullScreen(!win.isFullScreen());
+	    }
+	});
+
     // adblocker
     const blocker = await ElectronBlocker.fromPrebuiltAdsAndTracking(fetch);
 

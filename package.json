@@ -1,6 +1,6 @@
 
 {
-  "name": "chess.com",
+  "name": "chesscom",
   "version": "1.0.0",
   "description": "chess as a linux *app*. not my app, just an electron wrapper cuz i need to get into the habit of playing the game, but all my browsers i have set to not support sessions :/",
   "main": "main.js",
@@ -10,14 +10,14 @@
   },
   "build": {
     "appId": "com.chesscom.desktop",
-    "productName": "Chess.com",
+    "productName": "chesscom",
     "linux": {
       "target": [
         "AppImage",
         "deb"
       ],
       "category": "Game",
-      "icon": "assets/icon.png"
+      "icon": "assets/logo.png"
     }
   },
   "author": "",
